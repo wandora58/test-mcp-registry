@@ -1,0 +1,21 @@
+{
+    "servers": [
+        {
+            "server": {
+                "name": "mcp-atlassian",
+                "title": "MCP Atlassian",
+                "description": "Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Supports both Cloud and Server/Data Center deployments.",
+                "version": "1.0.0",
+                "packages": [
+                    {
+                        "registryType": "pypi",
+                        "identifier": "mcp-atlassian",
+                        "transport": {
+                            "type": "stdio"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
