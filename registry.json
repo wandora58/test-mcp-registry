@@ -2,14 +2,14 @@
     "servers": [
         {
             "server": {
-                "name": "mcp-atlassian",
-                "title": "MCP Atlassian",
-                "description": "Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Supports both Cloud and Server/Data Center deployments.",
-                "version": "1.0.0",
+                "name": "awslabs.aws-api-mcp-server",
+                "title": "AWS API MCP Server",
+                "description": "The AWS API MCP Server enables AI assistants to interact with AWS services and resources through AWS CLI commands.",
+                "version": "1.3.2",
                 "packages": [
                     {
                         "registryType": "pypi",
-                        "identifier": "mcp-atlassian",
+                        "identifier": "awslabs.aws-api-mcp-server",
                         "transport": {
                             "type": "stdio"
                         }
