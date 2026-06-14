@@ -2,7 +2,7 @@
     "servers": [
         {
             "server": {
-                "name": "awslabs.aws-api-mcp-server",
+                "name": "aws-api-mcp-server",
                 "title": "AWS API MCP Server",
                 "description": "Enables AI assistants to interact with AWS services and resources",
                 "version": "1.3.2",
